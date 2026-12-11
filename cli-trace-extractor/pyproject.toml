@@ -1,0 +1,14 @@
+[project]
+name = "cli-trace-extractor"
+version = "1.51.0"
+description = "Capture Claude Code, Codex CLI, Antigravity CLI, Muse Code, or Gemini CLI conversations as a JSON trace with latency metrics, optionally with a tmux-based terminal transcript"
+requires-python = ">=3.10"
+dependencies = [
+    "certifi",
+    "mitmproxy>=10.0.0",
+    "orjson>=3.9.0",
+    "questionary>=2.0,<3",
+]
+
+[project.scripts]
+cli-trace-extractor = "main:main"

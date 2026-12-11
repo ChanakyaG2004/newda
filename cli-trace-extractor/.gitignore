@@ -1,0 +1,14 @@
+__pycache__/
+*.py[oc]
+*.egg-info/
+build/
+dist/
+.venv/
+logs/
+claude_config/
+codex_home/
+agy_home/
+*.json
+.claude/
+.python-version
+uv.lock
